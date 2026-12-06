@@ -1,0 +1,6 @@
+{
+  "name": "Dev.Social — Portafolio de Mateo Silva",
+  "description": "Portafolio web personal estilo red social con identidad visual de Spotify.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
